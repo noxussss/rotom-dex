@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.streamlit/secrets.toml
+data/cloud_sync.json
+data/progress.json
+data/hunts.json
+data/ui_prefs.json

@@ -1,0 +1,4374 @@
+{
+  "enemies": [
+    {
+      "icon_code": "002",
+      "dex_num": 2,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Pflanzensäulen",
+        "Synthese",
+        "Solarstrahl",
+        "Matschbombe"
+      ],
+      "extra_move": "",
+      "ability": "Chlorophyll",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "005",
+      "dex_num": 5,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Feuersäulen",
+        "Drachenpuls",
+        "Ausdauer",
+        "Inferno"
+      ],
+      "extra_move": "",
+      "ability": "Solarkraft",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "008",
+      "dex_num": 8,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wassersäulen",
+        "Eisstrahl",
+        "Aurasphäre",
+        "Hydropumpe"
+      ],
+      "extra_move": "",
+      "ability": "Regengenuss",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "012g1",
+      "dex_num": 12,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Pollenknödel",
+        "Giftschock",
+        "Wutpulver",
+        "Gigasauger"
+      ],
+      "extra_move": "",
+      "ability": "Aufwertung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "026",
+      "dex_num": 26,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Hochspannung",
+        "Initiativetausch",
+        "Lichtschild",
+        "Fokusstoß"
+      ],
+      "extra_move": "",
+      "ability": "Blitzfänger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "026a",
+      "dex_num": 26,
+      "is_gmax": false,
+      "form_label": "Alola",
+      "level": 65,
+      "moves": [
+        "Donnerblitz",
+        "Elektrofeld",
+        "Psychokinese",
+        "Kanon"
+      ],
+      "extra_move": "",
+      "ability": "Surf-Schweif",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "028",
+      "dex_num": 28,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Zermalmklaue",
+        "Fruststampfer",
+        "Steinkante",
+        "Blutsauger"
+      ],
+      "extra_move": "",
+      "ability": "Sandschleier",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "028a",
+      "dex_num": 28,
+      "is_gmax": false,
+      "form_label": "Alola",
+      "level": 65,
+      "moves": [
+        "Lawine",
+        "Steinhagel",
+        "Durchbruch",
+        "Schwerttanz"
+      ],
+      "extra_move": "",
+      "ability": "Schneemantel",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "031",
+      "dex_num": 31,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Brandsand",
+        "Giftschock",
+        "Charme",
+        "Spukball"
+      ],
+      "extra_move": "",
+      "ability": "Giftdorn",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "034",
+      "dex_num": 34,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Pferdestärke",
+        "Feuerschlag",
+        "Eishieb",
+        "Donnerschlag"
+      ],
+      "extra_move": "",
+      "ability": "Rivalität",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "035",
+      "dex_num": 35,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Lebenstropfen",
+        "Magieflamme",
+        "Zauberblatt",
+        "Reflektor"
+      ],
+      "extra_move": "",
+      "ability": "Freundeshut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "036",
+      "dex_num": 36,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Meteorstrahl",
+        "Zauberschein",
+        "Spotlight",
+        "Kosmik-Kraft"
+      ],
+      "extra_move": "",
+      "ability": "Magieschild",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "039",
+      "dex_num": 39,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Delegator",
+        "Lichtschild",
+        "Trugträne",
+        "Diebeskuss"
+      ],
+      "extra_move": "",
+      "ability": "Freundeshut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "040",
+      "dex_num": 40,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Zauberschein",
+        "Kanon",
+        "Flächenmacht",
+        "Bitterkuss"
+      ],
+      "extra_move": "",
+      "ability": "Unbeugsamkeit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "044",
+      "dex_num": 44,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Giftschock",
+        "Toxin",
+        "Mondgewalt",
+        "Stachelspore"
+      ],
+      "extra_move": "",
+      "ability": "Chlorophyll",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "045",
+      "dex_num": 45,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Gigasauger",
+        "Grasfeld",
+        "Toxin",
+        "Pollenknödel"
+      ],
+      "extra_move": "",
+      "ability": "Chlorophyll",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "051",
+      "dex_num": 51,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Pferdestärke",
+        "Delegator",
+        "Lehmschelle",
+        "Steinhagel"
+      ],
+      "extra_move": "",
+      "ability": "Sandgewalt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "051a",
+      "dex_num": 51,
+      "is_gmax": false,
+      "form_label": "Alola",
+      "level": 65,
+      "moves": [
+        "Eisenschädel",
+        "Pferdestärke",
+        "Tiefschlag",
+        "Kreideschrei"
+      ],
+      "extra_move": "",
+      "ability": "Sandschleier",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "053",
+      "dex_num": 53,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Fassade",
+        "Knuddler",
+        "Offenlegung",
+        "Kanon"
+      ],
+      "extra_move": "",
+      "ability": "Techniker",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "053a",
+      "dex_num": 53,
+      "is_gmax": false,
+      "form_label": "Alola",
+      "level": 65,
+      "moves": [
+        "Gewissheit",
+        "Standpauke",
+        "Offenlegung",
+        "Verzögerung"
+      ],
+      "extra_move": "",
+      "ability": "Fellkleid",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "055",
+      "dex_num": 55,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wasserdüse",
+        "Kreideschrei",
+        "Megakick",
+        "Lake"
+      ],
+      "extra_move": "",
+      "ability": "Wassertempo",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "062",
+      "dex_num": 62,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Ableithieb",
+        "Bodyslam",
+        "Coaching",
+        "Aquadurchstoß"
+      ],
+      "extra_move": "",
+      "ability": "H2O-Absorber",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "064",
+      "dex_num": 64,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Psychoschock",
+        "Kanon",
+        "Ausdauer",
+        "Zauberschein"
+      ],
+      "extra_move": "",
+      "ability": "Magieschild",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "067",
+      "dex_num": 67,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wuchtschlag",
+        "Felsgrab",
+        "Gegenstoß",
+        "Coaching"
+      ],
+      "extra_move": "",
+      "ability": "Schildlos",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "073",
+      "dex_num": 73,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aquawelle",
+        "Hydropumpe",
+        "Gifthieb",
+        "Schwerttanz"
+      ],
+      "extra_move": "",
+      "ability": "Neutraltorso",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "080",
+      "dex_num": 80,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Flächenmacht",
+        "Psycho-Plus",
+        "Flammenwurf",
+        "Psychoschock"
+      ],
+      "extra_move": "",
+      "ability": "Tempomacher",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "082",
+      "dex_num": 82,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Elektroball",
+        "Lichtkanone",
+        "Magnetflug",
+        "Lichtschild"
+      ],
+      "extra_move": "",
+      "ability": "Analyse",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "093",
+      "dex_num": 93,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Bürde",
+        "Hypnose",
+        "Traumfresser",
+        "Energieball"
+      ],
+      "extra_move": "",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "099g1",
+      "dex_num": 99,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Krabbhammer",
+        "Rundumschutz",
+        "Schaufler",
+        "Kraftkoloss"
+      ],
+      "extra_move": "",
+      "ability": "Scherenmacht",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "103",
+      "dex_num": 103,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Psychoklinge",
+        "Solarstrahl",
+        "Fruststampfer",
+        "Feldimpuls"
+      ],
+      "extra_move": "",
+      "ability": "Reiche Ernte",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "105",
+      "dex_num": 105,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Knochmerang",
+        "Neck Strike",
+        "Eisenschädel",
+        "Kreideschrei"
+      ],
+      "extra_move": "",
+      "ability": "Kampfpanzer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "105a",
+      "dex_num": 105,
+      "is_gmax": false,
+      "form_label": "Alola",
+      "level": 65,
+      "moves": [
+        "Flammenblitz",
+        "Schattenknochen",
+        "Irrlicht",
+        "Eisenschädel"
+      ],
+      "extra_move": "",
+      "ability": "Steinhaupt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "106",
+      "dex_num": 106,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Nahkampf",
+        "Rundumschutz",
+        "Feuerfeger",
+        "Fußtritt"
+      ],
+      "extra_move": "",
+      "ability": "Flexibilität",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "107",
+      "dex_num": 107,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Steigerungshieb",
+        "Feuerschlag",
+        "Donnerschlag",
+        "Eishieb"
+      ],
+      "extra_move": "",
+      "ability": "Eisenfaust",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "108",
+      "dex_num": 108,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Kanon",
+        "Blizzard",
+        "Donner",
+        "Lehmbrühe"
+      ],
+      "extra_move": "",
+      "ability": "Dösigkeit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "110",
+      "dex_num": 110,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Klärsmog",
+        "Hitzewelle",
+        "Matschbombe",
+        "Finsteraura"
+      ],
+      "extra_move": "",
+      "ability": "Reaktionsgas",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "110a",
+      "dex_num": 110,
+      "is_gmax": false,
+      "form_label": "Galar",
+      "level": 65,
+      "moves": [
+        "Wunderdampf",
+        "Klärsmog",
+        "Flammenwurf",
+        "Verhöhner"
+      ],
+      "extra_move": "",
+      "ability": "Nebel-Erzeuger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "112",
+      "dex_num": 112,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schlagbohrer",
+        "Katapult",
+        "Schmalhorn",
+        "Grimasse"
+      ],
+      "extra_move": "",
+      "ability": "Steinhaupt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "113",
+      "dex_num": 113,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Kanon",
+        "Heilwoge",
+        "Rechte Hand",
+        "Lichtschild"
+      ],
+      "extra_move": "",
+      "ability": "Heilherz",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "114",
+      "dex_num": 114,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Blattgeißel",
+        "Stachelspore",
+        "Grasrutsche",
+        "Bodyslam"
+      ],
+      "extra_move": "",
+      "ability": "Floraschild",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "115",
+      "dex_num": 115,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Bodyslam",
+        "Tiefschlag",
+        "Schaufler",
+        "Wutanfall"
+      ],
+      "extra_move": "",
+      "ability": "Frühwecker",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "117",
+      "dex_num": 117,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Siedewasser",
+        "Drachenpuls",
+        "Delegator",
+        "Kanon"
+      ],
+      "extra_move": "",
+      "ability": "Superschütze",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "119",
+      "dex_num": 119,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Kaskade",
+        "Sprungfeder",
+        "Gifthieb",
+        "Schlagbohrer"
+      ],
+      "extra_move": "",
+      "ability": "Aquahülle",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "121",
+      "dex_num": 121,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Juwelenkraft",
+        "Zauberschein",
+        "Psychoklinge",
+        "Eissturm"
+      ],
+      "extra_move": "",
+      "ability": "Analyse",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "122",
+      "dex_num": 122,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Lichtschild",
+        "Reflektor",
+        "Rechte Hand",
+        "Psychokinese"
+      ],
+      "extra_move": "",
+      "ability": "Filter",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "122a",
+      "dex_num": 122,
+      "is_gmax": false,
+      "form_label": "Galar",
+      "level": 65,
+      "moves": [
+        "Lichtschild",
+        "Reflektor",
+        "Eissturm",
+        "Psychokinese"
+      ],
+      "extra_move": "",
+      "ability": "Eishaut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "123",
+      "dex_num": 123,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Zornklinge",
+        "Ruckzuckhieb",
+        "Gewissheit",
+        "Flügelschlag"
+      ],
+      "extra_move": "",
+      "ability": "Techniker",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "124",
+      "dex_num": 124,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Diebeskuss",
+        "Todeskuss",
+        "Eisstrahl",
+        "Kanon"
+      ],
+      "extra_move": "",
+      "ability": "Trockenheit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "125",
+      "dex_num": 125,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Hochspannung",
+        "Elektronetz",
+        "Rechte Hand",
+        "Kanon"
+      ],
+      "extra_move": "",
+      "ability": "Munterkeit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "126",
+      "dex_num": 126,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Feuersturm",
+        "Neidflammen",
+        "Klärsmog",
+        "Kanon"
+      ],
+      "extra_move": "",
+      "ability": "Munterkeit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "128",
+      "dex_num": 128,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Fassade",
+        "Pferdestärke",
+        "Nahkampf",
+        "Gewissheit"
+      ],
+      "extra_move": "",
+      "ability": "Kurzschluss",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "132",
+      "dex_num": 132,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wandler",
+        "—",
+        "—",
+        "—"
+      ],
+      "extra_move": "",
+      "ability": "Doppelgänger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "134",
+      "dex_num": 134,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aquawelle",
+        "Charme",
+        "Meteorologe",
+        "Dunkelnebel"
+      ],
+      "extra_move": "",
+      "ability": "H2O-Absorber",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "135",
+      "dex_num": 135,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Donnerblitz",
+        "Sternschauer",
+        "Spukball",
+        "Rechte Hand"
+      ],
+      "extra_move": "",
+      "ability": "Voltabsorber",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "136",
+      "dex_num": 136,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Neidflammen",
+        "Spukball",
+        "Kulleraugen",
+        "Zuflucht"
+      ],
+      "extra_move": "",
+      "ability": "Feuerfänger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "137",
+      "dex_num": 137,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schmarotzer",
+        "Eisstrahl",
+        "Donnerblitz",
+        "Hyperstrahl"
+      ],
+      "extra_move": "",
+      "ability": "Download",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "148",
+      "dex_num": 148,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Blizzard",
+        "Breitseite",
+        "Schuppenschuss",
+        "Donner"
+      ],
+      "extra_move": "",
+      "ability": "Expidermis",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "164",
+      "dex_num": 164,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Widerhall",
+        "Reflektor",
+        "Himmelsfeger",
+        "Hypnose"
+      ],
+      "extra_move": "",
+      "ability": "Aufwertung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "171",
+      "dex_num": 171,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aquawelle",
+        "Hydropumpe",
+        "Donnerblitz",
+        "Konfusstrahl"
+      ],
+      "extra_move": "",
+      "ability": "Voltabsorber",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "176",
+      "dex_num": 176,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Lebenstropfen",
+        "Spotlight",
+        "Knuddler",
+        "Magieflamme"
+      ],
+      "extra_move": "",
+      "ability": "Edelmut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "178",
+      "dex_num": 178,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Psychokinese",
+        "Wankelstrahl",
+        "Luftschnitt",
+        "Konfusstrahl"
+      ],
+      "extra_move": "",
+      "ability": "Magiespiegel",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "182",
+      "dex_num": 182,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Grasfeld",
+        "Gigasauger",
+        "Rechte Hand",
+        "Zauberschein"
+      ],
+      "extra_move": "",
+      "ability": "Heilherz",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "184",
+      "dex_num": 184,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wasserdüse",
+        "Knuddler",
+        "Nassschweif",
+        "Sprungfeder"
+      ],
+      "extra_move": "",
+      "ability": "Vegetarier",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "185",
+      "dex_num": 185,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Fruststampfer",
+        "Steinkante",
+        "Eisenabwehr",
+        "Body Press"
+      ],
+      "extra_move": "",
+      "ability": "Robustheit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "186",
+      "dex_num": 186,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aquadurchstoß",
+        "Kanon",
+        "Erdkräfte",
+        "Rechte Hand"
+      ],
+      "extra_move": "",
+      "ability": "Niesel",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "195",
+      "dex_num": 195,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Fokusstoß",
+        "Siedewasser",
+        "Toxin",
+        "Amnesie"
+      ],
+      "extra_move": "",
+      "ability": "Unkenntnis",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "199",
+      "dex_num": 199,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Seher",
+        "Ränkeschmied",
+        "Kalkklinge",
+        "Eishieb"
+      ],
+      "extra_move": "",
+      "ability": "Tempomacher",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "206",
+      "dex_num": 206,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Krabbelkracher",
+        "Doppelflügel",
+        "Spukball",
+        "Eisstrahl"
+      ],
+      "extra_move": "",
+      "ability": "Edelmut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "211",
+      "dex_num": 211,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schwerttanz",
+        "Gifthieb",
+        "Aquadurchstoß",
+        "Eisenwalze"
+      ],
+      "extra_move": "",
+      "ability": "Bedroher",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "215",
+      "dex_num": 215,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Dreifach-Axel",
+        "Frustventil",
+        "Neck Strike",
+        "Standpauke"
+      ],
+      "extra_move": "",
+      "ability": "Adlerauge",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "221",
+      "dex_num": 221,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Blizzard",
+        "Felsgrab",
+        "Eissplitter",
+        "Kraftkoloss"
+      ],
+      "extra_move": "",
+      "ability": "Speckschicht",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "224",
+      "dex_num": 224,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Krabbelkracher",
+        "Lichtkanone",
+        "Siedewasser",
+        "Säurespeier"
+      ],
+      "extra_move": "",
+      "ability": "Superschütze",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "226",
+      "dex_num": 226,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Luftschnitt",
+        "Taucher",
+        "Rundumschutz",
+        "Aquawelle"
+      ],
+      "extra_move": "",
+      "ability": "H2O-Absorber",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "227",
+      "dex_num": 227,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Gewissheit",
+        "Stahlflügel",
+        "Kreuzschere",
+        "Fliegen"
+      ],
+      "extra_move": "",
+      "ability": "Bruchrüstung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "237",
+      "dex_num": 237,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schlagbohrer",
+        "Dreifach-Axel",
+        "Durchbruch",
+        "Coaching"
+      ],
+      "extra_move": "",
+      "ability": "Bedroher",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "241",
+      "dex_num": 241,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Megakick",
+        "Milchgetränk",
+        "Donnerwelle",
+        "Knuddler"
+      ],
+      "extra_move": "",
+      "ability": "Rauflust",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "253",
+      "dex_num": 253,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Pflanzensäulen",
+        "Kreideschrei",
+        "Durchbruch",
+        "Ausdauer"
+      ],
+      "extra_move": "",
+      "ability": "Notdünger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "254",
+      "dex_num": 254,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Pflanzensäulen",
+        "Breitseite",
+        "Blättersturm",
+        "Kreuzschere"
+      ],
+      "extra_move": "",
+      "ability": "Entlastung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "256",
+      "dex_num": 256,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Feuersäulen",
+        "Fokusstoß",
+        "Daunenreigen",
+        "Fußtritt"
+      ],
+      "extra_move": "",
+      "ability": "Großbrand",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "257",
+      "dex_num": 257,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Feuersäulen",
+        "Feuerfeger",
+        "Nahkampf",
+        "Coaching"
+      ],
+      "extra_move": "",
+      "ability": "Temposchub",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "259",
+      "dex_num": 259,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wassersäulen",
+        "Kaskade",
+        "Schaufler",
+        "Eishieb"
+      ],
+      "extra_move": "",
+      "ability": "Sturzbach",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "260",
+      "dex_num": 260,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wassersäulen",
+        "Blizzard",
+        "Erdkräfte",
+        "Amnesie"
+      ],
+      "extra_move": "",
+      "ability": "Feuchtigkeit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "264",
+      "dex_num": 264,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schlitzer",
+        "Nadelrakete",
+        "Kulleraugen",
+        "Dunkelklaue"
+      ],
+      "extra_move": "",
+      "ability": "Mitnahme",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "264a",
+      "dex_num": 264,
+      "is_gmax": false,
+      "form_label": "Galar",
+      "level": 65,
+      "moves": [
+        "Neck Strike",
+        "Standpauke",
+        "Verhöhner",
+        "Delegator"
+      ],
+      "extra_move": "",
+      "ability": "Mitnahme",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "279",
+      "dex_num": 279,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Doppelflügel",
+        "Meteorologe",
+        "Rundumschutz",
+        "Ruckzuckhieb"
+      ],
+      "extra_move": "",
+      "ability": "Niesel",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "291",
+      "dex_num": 291,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Zornklinge",
+        "Delegator",
+        "Lehmschelle",
+        "Krabbelkracher"
+      ],
+      "extra_move": "",
+      "ability": "Temposchub",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "295",
+      "dex_num": 295,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Feldimpuls",
+        "Hyperstrahl",
+        "Fokusstoß",
+        "Blizzard"
+      ],
+      "extra_move": "",
+      "ability": "Rauflust",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "305",
+      "dex_num": 305,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Eisenwalze",
+        "Eisenschweif",
+        "Steinhagel",
+        "Metallsound"
+      ],
+      "extra_move": "",
+      "ability": "Robustheit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "310",
+      "dex_num": 310,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Hochspannung",
+        "Sternschauer",
+        "Hitzekoller",
+        "Psychobeißer"
+      ],
+      "extra_move": "",
+      "ability": "Blitzfänger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "315",
+      "dex_num": 315,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Blättersturm",
+        "Sondersensor",
+        "Meteorologe",
+        "Lebenstropfen"
+      ],
+      "extra_move": "",
+      "ability": "Giftdorn",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "319",
+      "dex_num": 319,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wasserdüse",
+        "Gewissheit",
+        "Angeberei",
+        "Schuppenschuss"
+      ],
+      "extra_move": "",
+      "ability": "Temposchub",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "320",
+      "dex_num": 320,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Lake",
+        "Eisenwalze",
+        "Sprungfeder",
+        "Ausdauer"
+      ],
+      "extra_move": "",
+      "ability": "Aquahülle",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "324",
+      "dex_num": 324,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Neidflammen",
+        "Inferno",
+        "Turbodreher",
+        "Rauchwolke"
+      ],
+      "extra_move": "",
+      "ability": "Dürre",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "330",
+      "dex_num": 330,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Stahlflügel",
+        "Drachenklaue",
+        "Käfergebrumm",
+        "Lehmschelle"
+      ],
+      "extra_move": "",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "334",
+      "dex_num": 334,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Zauberschein",
+        "Hitzewelle",
+        "Watteschild",
+        "Drachenpuls"
+      ],
+      "extra_move": "",
+      "ability": "Wolke Sieben",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "340",
+      "dex_num": 340,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Sprungfeder",
+        "Rülpser",
+        "Lehmbrühe",
+        "Zen-Kopfstoß"
+      ],
+      "extra_move": "",
+      "ability": "Hydration",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "342",
+      "dex_num": 342,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Frustventil",
+        "Fassade",
+        "Lehmbrühe",
+        "Schwerttanz"
+      ],
+      "extra_move": "",
+      "ability": "Anpassung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "344",
+      "dex_num": 344,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Bizarroraum",
+        "Psychokinese",
+        "Antik-Kraft",
+        "Hyperstrahl"
+      ],
+      "extra_move": "",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "346",
+      "dex_num": 346,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Energieball",
+        "Antik-Kraft",
+        "Magensäfte",
+        "Matschbombe"
+      ],
+      "extra_move": "",
+      "ability": "Saugnapf",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "348",
+      "dex_num": 348,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Kreuzschere",
+        "Katapult",
+        "Fruststampfer",
+        "Sandsturm"
+      ],
+      "extra_move": "",
+      "ability": "Kampfpanzer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "356",
+      "dex_num": 356,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schattenstoß",
+        "Bürde",
+        "Erdanziehung",
+        "Krabbelkracher"
+      ],
+      "extra_move": "",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "359",
+      "dex_num": 359,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Blizzard",
+        "Nachthieb",
+        "Schlitzer",
+        "Feuersturm"
+      ],
+      "extra_move": "",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "362",
+      "dex_num": 362,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Eisenwalze",
+        "Knirscher",
+        "Eiszahn",
+        "Trugträne"
+      ],
+      "extra_move": "",
+      "ability": "Eishaut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "364",
+      "dex_num": 364,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Eisstrahl",
+        "Lake",
+        "Taucher",
+        "Angeberei"
+      ],
+      "extra_move": "",
+      "ability": "Speckschicht",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "369",
+      "dex_num": 369,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aquadurchstoß",
+        "Kopfstoß",
+        "Dreschflegel",
+        "Schuppenschuss"
+      ],
+      "extra_move": "",
+      "ability": "Steinhaupt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "375",
+      "dex_num": 375,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Sternenhieb",
+        "Donnerschlag",
+        "Psychoklinge",
+        "Reflektor"
+      ],
+      "extra_move": "",
+      "ability": "Neutraltorso",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "405",
+      "dex_num": 405,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Fassade",
+        "Lichtschild",
+        "Hochspannung",
+        "Elektrofeld"
+      ],
+      "extra_move": "",
+      "ability": "Adrenalin",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "416",
+      "dex_num": 416,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schlagbefehl",
+        "Angeberei",
+        "Doppelflügel",
+        "Vergeltung"
+      ],
+      "extra_move": "",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "421",
+      "dex_num": 421,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Solarstrahl",
+        "Sorgensamen",
+        "Sonnentag",
+        "Meteorologe"
+      ],
+      "extra_move": "",
+      "ability": "Pflanzengabe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "423",
+      "dex_num": 423,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Bodyslam",
+        "Krabbelkracher",
+        "Felsgrab",
+        "Kaskade"
+      ],
+      "extra_move": "",
+      "ability": "Sandgewalt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "426",
+      "dex_num": 426,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Irrlicht",
+        "Psychokinese",
+        "Rückenwind",
+        "Donnerblitz"
+      ],
+      "extra_move": "",
+      "ability": "Finalschlag",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "428",
+      "dex_num": 428,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Ableithieb",
+        "Megakick",
+        "Charme",
+        "Sprungfeder"
+      ],
+      "extra_move": "",
+      "ability": "Charmebolzen",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "435",
+      "dex_num": 435,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Frustventil",
+        "Neidflammen",
+        "Säurespeier",
+        "Tiefschlag"
+      ],
+      "extra_move": "",
+      "ability": "Finalschlag",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "437",
+      "dex_num": 437,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Zen-Kopfstoß",
+        "Metallsound",
+        "Eisenwalze",
+        "Fähigkeitstausch"
+      ],
+      "extra_move": "",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "446",
+      "dex_num": 446,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Donnerschlag",
+        "Feuerschlag",
+        "Bodyslam",
+        "Mülltreffer"
+      ],
+      "extra_move": "",
+      "ability": "Speckschicht",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "452",
+      "dex_num": 452,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Frustventil",
+        "Kreuzschere",
+        "Akupressur",
+        "Eisenschweif"
+      ],
+      "extra_move": "",
+      "ability": "Kampfpanzer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "460",
+      "dex_num": 460,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Lawine",
+        "Auroraschleier",
+        "Kanon",
+        "Grasrutsche"
+      ],
+      "extra_move": "",
+      "ability": "Lärmschutz",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "478",
+      "dex_num": 478,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Dreifach-Axel",
+        "Eisesodem",
+        "Auroraschleier",
+        "Spukball"
+      ],
+      "extra_move": "",
+      "ability": "Schneemantel",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "479",
+      "dex_num": 479,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Elektroball",
+        "Irrlicht",
+        "Ränkeschmied",
+        "Bürde"
+      ],
+      "extra_move": "",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "508",
+      "dex_num": 508,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Gigastoß",
+        "Fassade",
+        "Kanon",
+        "Kulleraugen"
+      ],
+      "extra_move": "",
+      "ability": "Rauflust",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "510",
+      "dex_num": 510,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Gewissheit",
+        "Knuddler",
+        "Folterknecht",
+        "Kreideschrei"
+      ],
+      "extra_move": "",
+      "ability": "Flexibilität",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "518",
+      "dex_num": 518,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Flächenmacht",
+        "Psychoschock",
+        "Gähner",
+        "Energieball"
+      ],
+      "extra_move": "",
+      "ability": "Vorwarnung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "521",
+      "dex_num": 521,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Doppelflügel",
+        "Verhöhner",
+        "Daunenreigen",
+        "Rückenwind"
+      ],
+      "extra_move": "",
+      "ability": "Brustbieter",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "525",
+      "dex_num": 525,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Steinkante",
+        "Eisenabwehr",
+        "Body Press",
+        "Fruststampfer"
+      ],
+      "extra_move": "",
+      "ability": "Robustheit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "528",
+      "dex_num": 528,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wankelstrahl",
+        "Initiativetausch",
+        "Psychokinese",
+        "Luftschnitt"
+      ],
+      "extra_move": "",
+      "ability": "Wankelmut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "531",
+      "dex_num": 531,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Lebenstropfen",
+        "Diebeskuss",
+        "Schallwelle",
+        "Flammenwurf"
+      ],
+      "extra_move": "",
+      "ability": "Heilherz",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "533",
+      "dex_num": 533,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Power-Punch",
+        "Coaching",
+        "Durchbruch",
+        "Pferdestärke"
+      ],
+      "extra_move": "",
+      "ability": "Adrenalin",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "536",
+      "dex_num": 536,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Widerhall",
+        "Siedewasser",
+        "Erdkräfte",
+        "Sprungfeder"
+      ],
+      "extra_move": "",
+      "ability": "Wassertempo",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "537",
+      "dex_num": 537,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Widerhall",
+        "Superschall",
+        "Matschbombe",
+        "Kreideschrei"
+      ],
+      "extra_move": "",
+      "ability": "Wassertempo",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "545",
+      "dex_num": 545,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Eisenwalze",
+        "Toxin",
+        "Neck Strike",
+        "Vielender"
+      ],
+      "extra_move": "",
+      "ability": "Hexaplaga",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "547",
+      "dex_num": 547,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Orkan",
+        "Verhöhner",
+        "Energieball",
+        "Knuddler"
+      ],
+      "extra_move": "",
+      "ability": "Strolch",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "549",
+      "dex_num": 549,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Blättertanz",
+        "Falterreigen",
+        "Lichtschild",
+        "Pollenknödel"
+      ],
+      "extra_move": "",
+      "ability": "Tempomacher",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "550",
+      "dex_num": 550,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aquadurchstoß",
+        "Taucher",
+        "Psychobeißer",
+        "Eiszahn"
+      ],
+      "extra_move": "",
+      "ability": "Anpassung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "550a",
+      "dex_num": 550,
+      "is_gmax": false,
+      "form_label": "Blaulinig",
+      "level": 65,
+      "moves": [
+        "Siedewasser",
+        "Taucher",
+        "Knirscher",
+        "Delegator"
+      ],
+      "extra_move": "",
+      "ability": "Anpassung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "553",
+      "dex_num": 553,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Erdkräfte",
+        "Angeberei",
+        "Dark Lariat",
+        "Sandsturm"
+      ],
+      "extra_move": "",
+      "ability": "Kurzschluss",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "556",
+      "dex_num": 556,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Blättersturm",
+        "Energieball",
+        "Tiefschlag",
+        "Akupressur"
+      ],
+      "extra_move": "",
+      "ability": "Sturmsog",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "558",
+      "dex_num": 558,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Hausbruch",
+        "Kreuzschere",
+        "Felsgrab",
+        "Body Press"
+      ],
+      "extra_move": "",
+      "ability": "Panzerhaut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "561",
+      "dex_num": 561,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Psychokinese",
+        "Regentanz",
+        "Luftschnitt",
+        "Lichtkanone"
+      ],
+      "extra_move": "",
+      "ability": "Wunderhaut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "563",
+      "dex_num": 563,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Spukball",
+        "Dunkelnebel",
+        "Psychokinese",
+        "Wunderraum"
+      ],
+      "extra_move": "",
+      "ability": "Mumie",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "569g1",
+      "dex_num": 569,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Mülltreffer",
+        "Matschbombe",
+        "Ableithieb",
+        "Giftfalle"
+      ],
+      "extra_move": "",
+      "ability": "Finalschlag",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "573",
+      "dex_num": 573,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Widerhall",
+        "Kehrschelle",
+        "Lichtschild",
+        "Dreifach-Axel"
+      ],
+      "extra_move": "",
+      "ability": "Techniker",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "583",
+      "dex_num": 583,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Weißnebel",
+        "Eisstrahl",
+        "Blizzard",
+        "Schallwelle"
+      ],
+      "extra_move": "",
+      "ability": "Eishaut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "587",
+      "dex_num": 587,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Akrobatik",
+        "Hochspannung",
+        "Ausdauer",
+        "Elektronetz"
+      ],
+      "extra_move": "",
+      "ability": "Statik",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "589",
+      "dex_num": 589,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schlagbohrer",
+        "Kalkklinge",
+        "Zornklinge",
+        "Verhöhner"
+      ],
+      "extra_move": "",
+      "ability": "Panzerhaut",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "591",
+      "dex_num": 591,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Klärsmog",
+        "Wutpulver",
+        "Gigasauger",
+        "Giftschock"
+      ],
+      "extra_move": "",
+      "ability": "Sporenwirt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "593",
+      "dex_num": 593,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Zauberschein",
+        "Taucher",
+        "Bizarroraum",
+        "Eissturm"
+      ],
+      "extra_move": "",
+      "ability": "H2O-Absorber",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "596",
+      "dex_num": 596,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Donner",
+        "Käfergebrumm",
+        "Elektroball",
+        "Elektronetz"
+      ],
+      "extra_move": "",
+      "ability": "Facettenauge",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "600",
+      "dex_num": 600,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Ladestrahl",
+        "Hochspannung",
+        "Lichtkanone",
+        "Juwelenkraft"
+      ],
+      "extra_move": "",
+      "ability": "Minus",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "601",
+      "dex_num": 601,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Klikkdiskus",
+        "Gangwechsel",
+        "Gigastoß",
+        "Metallsound"
+      ],
+      "extra_move": "",
+      "ability": "Plus",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "606",
+      "dex_num": 606,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Flächenmacht",
+        "Meteorstrahl",
+        "Finsteraura",
+        "Kanon"
+      ],
+      "extra_move": "",
+      "ability": "Synchro",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "608",
+      "dex_num": 608,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Neidflammen",
+        "Krabbelkracher",
+        "Inferno",
+        "Bizarroraum"
+      ],
+      "extra_move": "",
+      "ability": "Feuerfänger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "611",
+      "dex_num": 611,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Gigastoß",
+        "Wutanfall",
+        "Breitseite",
+        "Kreuzschere"
+      ],
+      "extra_move": "",
+      "ability": "Rivalität",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "614",
+      "dex_num": 614,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Body Press",
+        "Blizzard",
+        "Eisesodem",
+        "Lake"
+      ],
+      "extra_move": "",
+      "ability": "Schneescharrer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "615",
+      "dex_num": 615,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Blizzard",
+        "Eisstrahl",
+        "Reflektor",
+        "Solarstrahl"
+      ],
+      "extra_move": "",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "617",
+      "dex_num": 617,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Käfertrutz",
+        "Säurespeier",
+        "Regentanz",
+        "Käfergebrumm"
+      ],
+      "extra_move": "",
+      "ability": "Hydration",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "618",
+      "dex_num": 618,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Elektrofeld",
+        "Donnerblitz",
+        "Erdkräfte",
+        "Lehmbrühe"
+      ],
+      "extra_move": "",
+      "ability": "Statik",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "618a",
+      "dex_num": 618,
+      "is_gmax": false,
+      "form_label": "Galar",
+      "level": 65,
+      "moves": [
+        "Metallsound",
+        "Feldimpuls",
+        "Schmarotzer",
+        "Erdkräfte"
+      ],
+      "extra_move": "",
+      "ability": "Mimese",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "620",
+      "dex_num": 620,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aurasphäre",
+        "Rundumschutz",
+        "Felsgrab",
+        "Megakick"
+      ],
+      "extra_move": "",
+      "ability": "Konzentrator",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "621",
+      "dex_num": 621,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Frustventil",
+        "Doppelflügel",
+        "Eisenschädel",
+        "Schaufler"
+      ],
+      "extra_move": "",
+      "ability": "Rohe Gewalt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "623",
+      "dex_num": 623,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Power-Punch",
+        "Finsterfaust",
+        "Brandsand",
+        "Bodyguard"
+      ],
+      "extra_move": "",
+      "ability": "Eisenfaust",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "625",
+      "dex_num": 625,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Nachthieb",
+        "Gifthieb",
+        "Psychoklinge",
+        "Metallsound"
+      ],
+      "extra_move": "",
+      "ability": "Konzentrator",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "626",
+      "dex_num": 626,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Bodyslam",
+        "Frustventil",
+        "Schmalhorn",
+        "Kraftkoloss"
+      ],
+      "extra_move": "",
+      "ability": "Vegetarier",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "631",
+      "dex_num": 631,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Feuerpeitsche",
+        "Hitzekoller",
+        "Sonnentag",
+        "Solarstrahl"
+      ],
+      "extra_move": "",
+      "ability": "Feuerfänger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "632",
+      "dex_num": 632,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Donnerzahn",
+        "Kreuzschere",
+        "Metallsound",
+        "Metallklaue"
+      ],
+      "extra_move": "",
+      "ability": "Hexaplaga",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "660",
+      "dex_num": 660,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Steinkante",
+        "Fruststampfer",
+        "Schaufler",
+        "Ruckzuckhieb"
+      ],
+      "extra_move": "",
+      "ability": "Kraftkoloss",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "663",
+      "dex_num": 663,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Rückenwind",
+        "Orkan",
+        "Stahlflügel",
+        "Flammenwurf"
+      ],
+      "extra_move": "",
+      "ability": "Orkanschwingen",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "675",
+      "dex_num": 675,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Patronenhieb",
+        "Hammerarm",
+        "Dark Lariat",
+        "Coaching"
+      ],
+      "extra_move": "",
+      "ability": "Eisenfaust",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "680",
+      "dex_num": 680,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Eisenschädel",
+        "Schwerttanz",
+        "Sanctoklinge",
+        "Aero-Ass"
+      ],
+      "extra_move": "",
+      "ability": "Schildlos",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "687",
+      "dex_num": 687,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Invertigo",
+        "Flächenmacht",
+        "Nachthieb",
+        "Donnerblitz"
+      ],
+      "extra_move": "",
+      "ability": "Umkehrung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "689",
+      "dex_num": 689,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Kalkklinge",
+        "Blizzard",
+        "Schädelwumme",
+        "Gifthieb"
+      ],
+      "extra_move": "",
+      "ability": "Krallenwucht",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "695",
+      "dex_num": 695,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Elektroball",
+        "Agilität",
+        "Kanon",
+        "Lehmschelle"
+      ],
+      "extra_move": "",
+      "ability": "Trockenheit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "697",
+      "dex_num": 697,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schuppenschuss",
+        "Felswurf",
+        "Kraftkoloss",
+        "Bodyslam"
+      ],
+      "extra_move": "",
+      "ability": "Titankiefer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "699",
+      "dex_num": 699,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Bodyslam",
+        "Donner",
+        "Antik-Kraft",
+        "Donnerwelle"
+      ],
+      "extra_move": "",
+      "ability": "Frostschicht",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "701",
+      "dex_num": 701,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Verhöhner",
+        "Gifthieb",
+        "Neck Strike",
+        "Fußtritt"
+      ],
+      "extra_move": "",
+      "ability": "Flexibilität",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "702",
+      "dex_num": 702,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Zwango",
+        "Donner",
+        "Zauberschein",
+        "Delegator"
+      ],
+      "extra_move": "",
+      "ability": "Plus",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "707",
+      "dex_num": 707,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Lichtschild",
+        "Trickschutz",
+        "Lichtkanone",
+        "Knuddler"
+      ],
+      "extra_move": "",
+      "ability": "Strolch",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "709",
+      "dex_num": 709,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Holzgeweih",
+        "Reflektor",
+        "Ableithieb",
+        "Bizarroraum"
+      ],
+      "extra_move": "",
+      "ability": "Reiche Ernte",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "711",
+      "dex_num": 711,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Magieflamme",
+        "Schattenstoß",
+        "Sorgensamen",
+        "Grimasse"
+      ],
+      "extra_move": "",
+      "ability": "Mitnahme",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "737",
+      "dex_num": 737,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Fadenschuss",
+        "Mystowellen",
+        "Funkensprung",
+        "Schaufler"
+      ],
+      "extra_move": "",
+      "ability": "Batterie",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "738",
+      "dex_num": 738,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Funkensprung",
+        "Lehmschelle",
+        "Gifthieb",
+        "Käfergebrumm"
+      ],
+      "extra_move": "",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "743",
+      "dex_num": 743,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Pollenknödel",
+        "Diebeskuss",
+        "Aromakur",
+        "Trugträne"
+      ],
+      "extra_move": "",
+      "ability": "Zuckerhülle",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "745a",
+      "dex_num": 745,
+      "is_gmax": false,
+      "form_label": "Nachtform",
+      "level": 65,
+      "moves": [
+        "Steinkante",
+        "Durchbruch",
+        "Verhöhner",
+        "Knirscher"
+      ],
+      "extra_move": "",
+      "ability": "Schildlos",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "745",
+      "dex_num": 745,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Turbofelsen",
+        "Steinkante",
+        "Kanon",
+        "Jauler"
+      ],
+      "extra_move": "",
+      "ability": "Sandscharrer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "750",
+      "dex_num": 750,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Frustventil",
+        "Kraftkoloss",
+        "Sandgrab",
+        "Zertrümmerer"
+      ],
+      "extra_move": "",
+      "ability": "Tempomacher",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "752",
+      "dex_num": 752,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aquadurchstoß",
+        "Zwango",
+        "Anfallen",
+        "Gifthieb"
+      ],
+      "extra_move": "",
+      "ability": "H2O-Absorber",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "754",
+      "dex_num": 754,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Blättersturm",
+        "Meteorologe",
+        "Kreuzschere",
+        "Kanon"
+      ],
+      "extra_move": "",
+      "ability": "Umkehrung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "756",
+      "dex_num": 756,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Kraftabsorber",
+        "Mondgewalt",
+        "Regentanz",
+        "Meteorologe"
+      ],
+      "extra_move": "",
+      "ability": "Regengenuss",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "758",
+      "dex_num": 758,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Toxin",
+        "Flammenwurf",
+        "Giftstreich",
+        "Giftfalle"
+      ],
+      "extra_move": "",
+      "ability": "Korrosion",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "760",
+      "dex_num": 760,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Risikotackle",
+        "Kulleraugen",
+        "Gegenstoß",
+        "Gigastoß"
+      ],
+      "extra_move": "",
+      "ability": "Tollpatsch",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "763",
+      "dex_num": 763,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aromakur",
+        "Tropenkick",
+        "Akrobatik",
+        "Angeberei"
+      ],
+      "extra_move": "",
+      "ability": "Majestät",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "764",
+      "dex_num": 764,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Florakur",
+        "Diebeskuss",
+        "Galanterie",
+        "Energieball"
+      ],
+      "extra_move": "",
+      "ability": "Heilwandel",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "765",
+      "dex_num": 765,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Kommando",
+        "Lichtschild",
+        "Psychokinese",
+        "Psychoschock"
+      ],
+      "extra_move": "",
+      "ability": "Nutznießer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "766",
+      "dex_num": 766,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Durchbruch",
+        "Felsgrab",
+        "Delegator",
+        "Akrobatik"
+      ],
+      "extra_move": "",
+      "ability": "Receiver",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "770",
+      "dex_num": 770,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Feldimpuls",
+        "Brandsand",
+        "Sandsammler",
+        "Spukball"
+      ],
+      "extra_move": "",
+      "ability": "Sandschleier",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "771",
+      "dex_num": 771,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Toxin",
+        "Verhöhner",
+        "Giftfalle",
+        "Konter"
+      ],
+      "extra_move": "",
+      "ability": "Magenkrempler",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "777",
+      "dex_num": 777,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wangenrubbler",
+        "Gifthieb",
+        "Elektronetz",
+        "Eisenschädel"
+      ],
+      "extra_move": "",
+      "ability": "Robustheit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "778",
+      "dex_num": 778,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Dunkelklaue",
+        "Schlitzer",
+        "Kulleraugen",
+        "Fluch"
+      ],
+      "extra_move": "",
+      "ability": "Kostümspuk",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "820",
+      "dex_num": 820,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Gyroball",
+        "Psychobeißer",
+        "Schwerttanz",
+        "Bodyslam"
+      ],
+      "extra_move": "",
+      "ability": "Backentaschen",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "826g1",
+      "dex_num": 826,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Galanterie",
+        "Psychokinese",
+        "Psystrahl",
+        "Käfertrutz"
+      ],
+      "extra_move": "",
+      "ability": "Hexaplaga",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "828",
+      "dex_num": 828,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Schmarotzer",
+        "Standpauke",
+        "Verhöhner",
+        "Neidflammen"
+      ],
+      "extra_move": "",
+      "ability": "Entlastung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "830",
+      "dex_num": 830,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Lichtschild",
+        "Meteorologe",
+        "Watteschild",
+        "Blättersturm"
+      ],
+      "extra_move": "",
+      "ability": "Sporenwirt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "832",
+      "dex_num": 832,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Grasrutsche",
+        "Megakick",
+        "Body Press",
+        "Delegator"
+      ],
+      "extra_move": "",
+      "ability": "Flauschigkeit",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "834",
+      "dex_num": 834,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Kalkklinge",
+        "Krabbelkracher",
+        "Schmalhorn",
+        "Steinhagel"
+      ],
+      "extra_move": "",
+      "ability": "Titankiefer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "836",
+      "dex_num": 836,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Hochspannung",
+        "Knirscher",
+        "Charme",
+        "Rechte Hand"
+      ],
+      "extra_move": "",
+      "ability": "Titankiefer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "838",
+      "dex_num": 838,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Hitzekoller",
+        "Feuerwirbel",
+        "Reflektor",
+        "Steinhagel"
+      ],
+      "extra_move": "",
+      "ability": "Feuerfänger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "839g1",
+      "dex_num": 839,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Rauchwolke",
+        "Meteorstrahl",
+        "Flammenwurf",
+        "Siedewasser"
+      ],
+      "extra_move": "",
+      "ability": "Dampfantrieb",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "844g1",
+      "dex_num": 844,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Brandsand",
+        "Schuppenschuss",
+        "Krabbelkracher",
+        "Schlangenblick"
+      ],
+      "extra_move": "",
+      "ability": "Sandspeier",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "845",
+      "dex_num": 845,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Taucher",
+        "Ausdauer",
+        "Amnesie",
+        "Neck Strike"
+      ],
+      "extra_move": "",
+      "ability": "Würggeschoss",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "847",
+      "dex_num": 847,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Wasserdüse",
+        "Schuppenschuss",
+        "Gewissheit",
+        "Ausdauer"
+      ],
+      "extra_move": "",
+      "ability": "Wassertempo",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "849g1",
+      "dex_num": 849,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Hochspannung",
+        "Donnerwelle",
+        "Schallwelle",
+        "Tränendrüse"
+      ],
+      "extra_move": "",
+      "ability": "Plus",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "851g1",
+      "dex_num": 851,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Flammenwurf",
+        "Brandsand",
+        "Giftschock",
+        "Slam"
+      ],
+      "extra_move": "",
+      "ability": "Pulverrauch",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "853",
+      "dex_num": 853,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Invertigo",
+        "Ableithieb",
+        "Lehmbrühe",
+        "Fokusstoß"
+      ],
+      "extra_move": "",
+      "ability": "Flexibilität",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "855",
+      "dex_num": 855,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aromakur",
+        "Tiefschlag",
+        "Psychoschock",
+        "Gigasauger"
+      ],
+      "extra_move": "",
+      "ability": "Bruchrüstung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "858g1",
+      "dex_num": 858,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Flächenmacht",
+        "Knuddler",
+        "Lebenstropfen",
+        "Bodyguard"
+      ],
+      "extra_move": "",
+      "ability": "Vorahnung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "861g1",
+      "dex_num": 861,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Steigerungshieb",
+        "Finsteraura",
+        "Krafttausch",
+        "Vertrauenssache"
+      ],
+      "extra_move": "",
+      "ability": "Strolch",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "862",
+      "dex_num": 862,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Frustventil",
+        "Donnerblitz",
+        "Fassade",
+        "Kreideschrei"
+      ],
+      "extra_move": "",
+      "ability": "Achtlos",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "863",
+      "dex_num": 863,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Metallklaue",
+        "Amnesie",
+        "Frustventil",
+        "Donner"
+      ],
+      "extra_move": "",
+      "ability": "Stählerner Wille",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "869g1",
+      "dex_num": 869,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Verzierung",
+        "Zauberschein",
+        "Magieflamme",
+        "Zauberblatt"
+      ],
+      "extra_move": "",
+      "ability": "Dufthülle",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "870",
+      "dex_num": 870,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Überrumpler",
+        "Schwerttanz",
+        "Schmalhorn",
+        "Durchbruch"
+      ],
+      "extra_move": "",
+      "ability": "Kampfpanzer",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "871",
+      "dex_num": 871,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Hydropumpe",
+        "Donner",
+        "Akupressur",
+        "Giftfalle"
+      ],
+      "extra_move": "",
+      "ability": "Elektro-Erzeuger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "873",
+      "dex_num": 873,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Meteorologe",
+        "Rückenwind",
+        "Käfertrutz",
+        "Orkan"
+      ],
+      "extra_move": "",
+      "ability": "Eisflügelstaub",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "876",
+      "dex_num": 876,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Magieflamme",
+        "Flächenmacht",
+        "Gedankengut",
+        "Spukball"
+      ],
+      "extra_move": "",
+      "ability": "Synchro",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "877",
+      "dex_num": 877,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Aura-Rad",
+        "Finsteraura",
+        "Donnerblitz",
+        "Eiszahn"
+      ],
+      "extra_move": "",
+      "ability": "Heißhunger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "879",
+      "dex_num": 879,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Eisenabwehr",
+        "Body Press",
+        "Lichtkanone",
+        "Eisenwalze"
+      ],
+      "extra_move": "",
+      "ability": "Rohe Gewalt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "884g1",
+      "dex_num": 884,
+      "is_gmax": true,
+      "form_label": "Gigadynamax",
+      "level": 65,
+      "moves": [
+        "Breitseite",
+        "Donnerwelle",
+        "Eisenschädel",
+        "Donnerblitz"
+      ],
+      "extra_move": "",
+      "ability": "Leichtmetall",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "886",
+      "dex_num": 886,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 65,
+      "moves": [
+        "Drachenstoß",
+        "Gewissheit",
+        "Irrlicht",
+        "Spukball"
+      ],
+      "extra_move": "",
+      "ability": "Neutraltorso",
+      "exclusivity": "both"
+    }
+  ],
+  "bosses": [
+    {
+      "icon_code": "144",
+      "dex_num": 144,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Eisstrahl",
+        "Gefriertrockner",
+        "Orkan",
+        "Weißnebel"
+      ],
+      "extra_move": "Blizzard",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "145",
+      "dex_num": 145,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Donner",
+        "Bohrschnabel",
+        "Sturzflug",
+        "Agilität"
+      ],
+      "extra_move": "Ladungsstoß",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "146",
+      "dex_num": 146,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Hitzewelle",
+        "Flügelschlag",
+        "Silberblick",
+        "Feuerwirbel"
+      ],
+      "extra_move": "",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "150",
+      "dex_num": 150,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Psychokinese",
+        "Aussetzer",
+        "Genesung",
+        "Blizzard"
+      ],
+      "extra_move": "Psychostoß",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "243",
+      "dex_num": 243,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Donnerblitz",
+        "Jauler",
+        "Turbotempo",
+        "Meteorologe"
+      ],
+      "extra_move": "Funkensprung",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "244",
+      "dex_num": 244,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Flammenwurf",
+        "Grimasse",
+        "Turbotempo",
+        "Knirscher"
+      ],
+      "extra_move": "Flammenrad",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "245",
+      "dex_num": 245,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Aquadurchstoß",
+        "Sondersensor",
+        "Turbotempo",
+        "Gedankengut"
+      ],
+      "extra_move": "Aquawelle",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "249",
+      "dex_num": 249,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Drachenpuls",
+        "Sondersensor",
+        "Whirlpool",
+        "Antik-Kraft"
+      ],
+      "extra_move": "Luftstoß",
+      "ability": "Erzwinger",
+      "exclusivity": "shield"
+    },
+    {
+      "icon_code": "250",
+      "dex_num": 250,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Flammenblitz",
+        "Sondersensor",
+        "Sonnentag",
+        "Antik-Kraft"
+      ],
+      "extra_move": "Läuterfeuer",
+      "ability": "Erzwinger",
+      "exclusivity": "sword"
+    },
+    {
+      "icon_code": "380",
+      "dex_num": 380,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Typenspiegel",
+        "Feuerodem",
+        "Zen-Kopfstoß",
+        "Surfer"
+      ],
+      "extra_move": "",
+      "ability": "Schwebe",
+      "exclusivity": "shield"
+    },
+    {
+      "icon_code": "381",
+      "dex_num": 381,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Drachentanz",
+        "Drachenpuls",
+        "Zen-Kopfstoß",
+        "Aurasphäre"
+      ],
+      "extra_move": "Scheinwerfer",
+      "ability": "Schwebe",
+      "exclusivity": "sword"
+    },
+    {
+      "icon_code": "382",
+      "dex_num": 382,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Surfer",
+        "Bodyslam",
+        "Wasserring",
+        "Donner"
+      ],
+      "extra_move": "Ursprungswoge",
+      "ability": "Niesel",
+      "exclusivity": "shield"
+    },
+    {
+      "icon_code": "383",
+      "dex_num": 383,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Erdbeben",
+        "Grimasse",
+        "Flammensturm",
+        "Hammerarm"
+      ],
+      "extra_move": "Abgrundsklinge",
+      "ability": "Dürre",
+      "exclusivity": "sword"
+    },
+    {
+      "icon_code": "384",
+      "dex_num": 384,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Zenitstürmer",
+        "Wirbler",
+        "Turbotempo",
+        "Windhose"
+      ],
+      "extra_move": "Drachenpuls",
+      "ability": "Klimaschutz",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "480",
+      "dex_num": 480,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Psychokinese",
+        "Seher",
+        "Magieraum",
+        "Spukball"
+      ],
+      "extra_move": "Sternschauer",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "481",
+      "dex_num": 481,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Psychokinese",
+        "Charme",
+        "Diebeskuss",
+        "Triplette"
+      ],
+      "extra_move": "Sternschauer",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "482",
+      "dex_num": 482,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Psychokinese",
+        "Zauberschein",
+        "Ränkeschmied",
+        "Fassade"
+      ],
+      "extra_move": "Sternschauer",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "483",
+      "dex_num": 483,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Schlitzer",
+        "Antik-Kraft",
+        "Lichtkanone",
+        "Drachenklaue"
+      ],
+      "extra_move": "Eisenschweif",
+      "ability": "Erzwinger",
+      "exclusivity": "sword"
+    },
+    {
+      "icon_code": "484",
+      "dex_num": 484,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Schlitzer",
+        "Surfer",
+        "Antik-Kraft",
+        "Drachenklaue"
+      ],
+      "extra_move": "Nassschweif",
+      "ability": "Erzwinger",
+      "exclusivity": "shield"
+    },
+    {
+      "icon_code": "485",
+      "dex_num": 485,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Metallsound",
+        "Flammensturm",
+        "Knirscher",
+        "Eisenschädel"
+      ],
+      "extra_move": "Hitzewelle",
+      "ability": "Feuerfänger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "487",
+      "dex_num": 487,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Drachenklaue",
+        "Grimasse",
+        "Spukball",
+        "Antik-Kraft"
+      ],
+      "extra_move": "Dunkelklaue",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "488",
+      "dex_num": 488,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Eissturm",
+        "Mondgewalt",
+        "Psychoklinge",
+        "Psychoschock"
+      ],
+      "extra_move": "Psychokinese",
+      "ability": "Schwebe",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "641",
+      "dex_num": 641,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Orkan",
+        "Agilität",
+        "Eissturm",
+        "Hitzewelle"
+      ],
+      "extra_move": "Windschnitt",
+      "ability": "Strolch",
+      "exclusivity": "sword"
+    },
+    {
+      "icon_code": "642",
+      "dex_num": 642,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Donner",
+        "Regentanz",
+        "Meteorologe",
+        "Schlammwoge"
+      ],
+      "extra_move": "Ladungsstoß",
+      "ability": "Strolch",
+      "exclusivity": "shield"
+    },
+    {
+      "icon_code": "643",
+      "dex_num": 643,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Kampfgebrüll",
+        "Sondersensor",
+        "Kreuzflamme",
+        "Drachenpuls"
+      ],
+      "extra_move": "Blauflammen",
+      "ability": "Turbobrand",
+      "exclusivity": "sword"
+    },
+    {
+      "icon_code": "644",
+      "dex_num": 644,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Kampfgebrüll",
+        "Schlitzer",
+        "Kreuzdonner",
+        "Drachenklaue"
+      ],
+      "extra_move": "Blitzschlag",
+      "ability": "Teravolt",
+      "exclusivity": "shield"
+    },
+    {
+      "icon_code": "645",
+      "dex_num": 645,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Sandgrab",
+        "Steinhagel",
+        "Dampfwalze",
+        "Fokusstoß"
+      ],
+      "extra_move": "Erdbeben",
+      "ability": "Sandgewalt",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "646",
+      "dex_num": 646,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Eisstrahl",
+        "Schallwelle",
+        "Spukball",
+        "Grimasse"
+      ],
+      "extra_move": "Eiszeit",
+      "ability": "Erzwinger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "716",
+      "dex_num": 716,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Verwurzler",
+        "Zauberschein",
+        "Mondgewalt",
+        "Holzgeweih"
+      ],
+      "extra_move": "",
+      "ability": "Feenaura",
+      "exclusivity": "sword"
+    },
+    {
+      "icon_code": "717",
+      "dex_num": 717,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Verhöhner",
+        "Unheilsschwingen",
+        "Drachenstoß",
+        "Tiefschlag"
+      ],
+      "extra_move": "Standpauke",
+      "ability": "Dunkelaura",
+      "exclusivity": "shield"
+    },
+    {
+      "icon_code": "718",
+      "dex_num": 718,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Tausend Pfeile",
+        "Bodengewalt",
+        "Drachenpuls",
+        "Klammergriff"
+      ],
+      "extra_move": "",
+      "ability": "Scharwandel",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "785",
+      "dex_num": 785,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Donnerblitz",
+        "Ruckzuckhieb",
+        "Sturzflug",
+        "Verhöhner"
+      ],
+      "extra_move": "Ladungsstoß",
+      "ability": "Elektro-Erzeuger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "786",
+      "dex_num": 786,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Psychokinese",
+        "Knuddler",
+        "Magieraum",
+        "Charme"
+      ],
+      "extra_move": "Psychoschock",
+      "ability": "Psycho-Erzeuger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "787",
+      "dex_num": 787,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Kraftkoloss",
+        "Vielender",
+        "Holzhammer",
+        "Grimasse"
+      ],
+      "extra_move": "Holzgeweih",
+      "ability": "Gras-Erzeuger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "788",
+      "dex_num": 788,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Whirlpool",
+        "Aquawelle",
+        "Lake",
+        "Mondgewalt"
+      ],
+      "extra_move": "Surfer",
+      "ability": "Nebel-Erzeuger",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "791",
+      "dex_num": 791,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Zen-Kopfstoß",
+        "Feuerwirbel",
+        "Eisenschweif",
+        "Kampfgebrüll"
+      ],
+      "extra_move": "Stahlgestirn",
+      "ability": "Metallprotektor",
+      "exclusivity": "sword"
+    },
+    {
+      "icon_code": "792",
+      "dex_num": 792,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Spukball",
+        "Mondgewalt",
+        "Magiemantel",
+        "Sternschauer"
+      ],
+      "extra_move": "Schattenstrahl",
+      "ability": "Phantomschutz",
+      "exclusivity": "shield"
+    },
+    {
+      "icon_code": "793",
+      "dex_num": 793,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Wunderraum",
+        "Schlammwoge",
+        "Wirbler",
+        "Säurespeier"
+      ],
+      "extra_move": "Juwelenkraft",
+      "ability": "Bestien-Boost",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "794",
+      "dex_num": 794,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Steigerungshieb",
+        "Verhöhner",
+        "Blutsauger",
+        "Wuchtschlag"
+      ],
+      "extra_move": "Anfallen",
+      "ability": "Bestien-Boost",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "795",
+      "dex_num": 795,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Turmkick",
+        "Sternschauer",
+        "Neck Strike",
+        "Anfallen"
+      ],
+      "extra_move": "Käfergebrumm",
+      "ability": "Bestien-Boost",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "796",
+      "dex_num": 796,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Blattgeißel",
+        "Ladungsstoß",
+        "Mystowellen",
+        "Wirbler"
+      ],
+      "extra_move": "",
+      "ability": "Bestien-Boost",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "797",
+      "dex_num": 797,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Egelsamen",
+        "Katapult",
+        "Gyroball",
+        "Erdbeben"
+      ],
+      "extra_move": "Lichtkanone",
+      "ability": "Bestien-Boost",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "798",
+      "dex_num": 798,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Vakuumwelle",
+        "Windschnitt",
+        "Laubklinge",
+        "Schwerttanz"
+      ],
+      "extra_move": "",
+      "ability": "Bestien-Boost",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "799",
+      "dex_num": 799,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Drachenstoß",
+        "Fruststampfer",
+        "Wirbler",
+        "Megahieb"
+      ],
+      "extra_move": "Knirscher",
+      "ability": "Bestien-Boost",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "800",
+      "dex_num": 800,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Psychoklinge",
+        "Ladestrahl",
+        "Juwelenkraft",
+        "Autotomie"
+      ],
+      "extra_move": "Photonen-Geysir",
+      "ability": "Prismarüstung",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "805",
+      "dex_num": 805,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Steinhagel",
+        "Risikotackle",
+        "Wirbler",
+        "Autotomie"
+      ],
+      "extra_move": "Eisenschädel",
+      "ability": "Bestien-Boost",
+      "exclusivity": "both"
+    },
+    {
+      "icon_code": "806",
+      "dex_num": 806,
+      "is_gmax": false,
+      "form_label": "",
+      "level": 70,
+      "moves": [
+        "Dunkelklaue",
+        "Verhöhner",
+        "Feuersturm",
+        "Zen-Kopfstoß"
+      ],
+      "extra_move": "Magieflamme",
+      "ability": "Bestien-Boost",
+      "exclusivity": "both"
+    }
+  ]
+}
